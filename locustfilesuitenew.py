@@ -1,0 +1,40 @@
+# locustfilesuite.py
+
+from get01_locustfile_csp import MasterDataUser
+from get02_locustfile_csp import CentersUser
+from get03_locustfile_csp import IFOSCentersUser
+from get04_locustfile_csp import ServiceListUser
+from get05_locustfile_csp import OptionalSubjectUser
+from get06_locustfile_csp import InterviewMediumUser
+from get07_locustfile_csp import IFOSMainsSubjectsUser
+from get08_locustfile_csp import PreCentersUser
+
+# token-based exam details
+from get09_locustfile_csp import ExamDetailsUser
+
+# downloads (token picked from CSV inside each file)
+from get10_locustfile_csp import DownloadPhotoUser
+from get11_locustfile_csp import DownloadSignatureUser
+from get12_locustfile_csp import DownloadIdCardUser
+from get13_locustfile_csp import DownloadBoardCertificateUser
+from get14_locustfile_csp import DownloadCasteCertificateUser
+from get15_locustfile_csp import DownloadDisabilityCertificateUser
+from get16_locustfile_csp import DownloadNameChangeCertificateUser
+from get17_locustfile_csp import DownloadPwRecommendationUser
+from get18_locustfile_csp import DownloadGraduationDegreeUser
+from get19_locustfile_csp import DownloadForeignDegreeUser
+from get20_locustfile_csp import DownloadEquivalenceCertificateUser
+from get21_locustfile_csp import DownloadAgeRelaxationCertificateUser
+from get22_locustfile_csp import DownloadScribePhotoUser
+from get23_locustfile_csp import DownloadScribeSignatureUser
+from get24_locustfile_csp import DownloadWritingExtremityCertificateUser
+from get25_locustfile_csp import DownloadAssistiveDeviceUser
+from get26_locustfile_csp import DownloadMergedITRUser
+from get27_locustfile_csp import DownloadFatherGovernmentOrderUser
+from get28_locustfile_csp import DownloadMotherGovernmentOrderUser
+from get29_locustfile_csp import DownloadDocumentaryProofUser
+from get30_locustfile_csp import DownloadEwsStatusDocsUser
+from get31_locustfile_csp import DownloadHailingCertificateUser
+
+# OPTIONAL: If you want a single combined user instead of picking in UI,
+# you can define a combined user with TaskSet etc. (not needed for now).
