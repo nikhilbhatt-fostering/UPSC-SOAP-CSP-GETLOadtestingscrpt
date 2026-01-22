@@ -91,7 +91,7 @@ import csv
 import glob
 import random
 import string
-from locust import HttpUser, task, between
+from locust import HttpUser, task, between, constant_throughput
 
 PHOTO_FILE = "/home/Phoenix/locust-test/photo.jpg"
 LIVE_PHOTO_FILE = "/home/Phoenix/locust-test/live_photo.jpg"
@@ -149,7 +149,7 @@ def validate_status_True(resp):
 
 
 class OnboardingUser(HttpUser):
-    wait_time = between(1, 3)
+    wait_time = constant_throughput(100)
 
     def on_start(self):
         # Pick one encrypted id per user session
